@@ -1,0 +1,12 @@
+Test Summary Report – Manual Testing of Student Attendance Tracker (Android)
+
+Total Test Cases Executed: 3
+Passed: 3
+Failed: 0
+
+Total Bugs Reported: 2
+Critical: 1
+High: 1
+
+Conclusion:
+The app performed well in basic scenarios but presented significant issues in date handling and data consistency. Bugs have been reported for resolution.

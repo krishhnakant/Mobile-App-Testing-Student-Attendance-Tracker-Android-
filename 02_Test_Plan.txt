@@ -1,0 +1,32 @@
+Test Plan – Manual Testing of Student Attendance Tracker (Android)
+
+Objective:
+To ensure the stability and usability of the Student Attendance Tracker mobile application.
+
+Scope:
+This test plan covers login, attendance marking, and report generation features on Android.
+
+Test Strategy:
+- Manual Testing
+- Functional and UI Testing
+- Compatibility Testing on Android 9, 10, and 11
+
+Test Environment:
+- Devices: Android smartphones (Samsung, Redmi)
+- OS: Android 9/10/11
+
+Tools:
+- Microsoft Excel
+
+Entry Criteria:
+- Access to APK of the mobile app
+- Defined user workflows and functional documentation
+
+Exit Criteria:
+- All major test cases executed and passed
+- Critical bugs resolved and verified
+
+Deliverables:
+- Test Case Document
+- Bug Report
+- Summary Report

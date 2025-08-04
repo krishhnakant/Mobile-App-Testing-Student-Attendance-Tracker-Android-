@@ -1,0 +1,21 @@
+Manual Testing of Student Attendance Tracker – Android Mobile App
+
+Objective:
+To conduct manual testing on an Android-based mobile application that allows students and faculty to track and manage attendance.
+
+Modules Tested:
+- User Login
+- Attendance Marking
+- Attendance Report Generation
+
+Tools Used:
+- Microsoft Excel
+
+Testing Types:
+- Functional Testing
+- UI Testing
+- Positive and Negative Testing
+- Compatibility Testing (Android versions)
+
+Outcome:
+Identified and reported bugs such as crashes during date selection and incorrect user data display. Test results and bug reports were documented using Excel.
